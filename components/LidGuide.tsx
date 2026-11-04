@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { guidePath, guides, lidGuideSlugs } from "@/lib/guides";
 import { site } from "@/lib/site";
 
@@ -75,9 +76,7 @@ export function LidGuide({
         Empty jars and lids only. MOQ {site.moq} pcs. Price on inquiry.
       </p>
       <p className="mt-6">
-        <Link href="/contact" className="text-sm font-medium text-accent hover:underline">
-          Ask for a lid quote
-        </Link>
+        <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
       </p>
     </div>
   );

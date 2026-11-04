@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
+import { getGuide } from "@/lib/guides";
 import { site } from "@/lib/site";
 
+const guide = getGuide("glass-lid-candle-jars");
+
 export const metadata: Metadata = {
-  title: "Glass lid candle jars",
-  description:
-    "Empty 7 oz and 12 oz candle jars with a glass lid and a paper box. Heat-resistant jars. A test report for your size is made when you need it. MOQ 240 pcs.",
+  title: guide.title,
+  description: guide.description,
   alternates: { canonical: "/guides/glass-lid-candle-jars" },
 };
 
@@ -96,12 +99,7 @@ export default function GlassLidCandleJarsPage() {
       </p>
 
       <p className="mt-6 flex flex-wrap gap-3">
-        <Link
-          href="/contact"
-          className="rounded-full bg-accent px-5 py-2.5 text-sm text-paper hover:bg-accent/90"
-        >
-          Request a quote
-        </Link>
+        <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
         <Link
           href="/products"
           className="rounded-full border border-line px-5 py-2.5 text-sm hover:bg-card"

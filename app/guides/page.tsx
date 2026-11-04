@@ -5,7 +5,7 @@ import { guides, guidePath } from "@/lib/guides";
 export const metadata: Metadata = {
   title: "Buyer guides",
   description:
-    "Plain-language notes for candle brands buying empty glass jars: heat resistance, ounce sizes, lid engraving, and custom OEM.",
+    "Buyer guides for empty glass candle jars: heat resistance, ounce sizes, 8 oz fill, custom OEM, and metal, bamboo or wood lids. Free stock samples, MOQ 240.",
   alternates: { canonical: "/guides" },
 };
 

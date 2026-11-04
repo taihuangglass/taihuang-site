@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { InquiryForm } from "@/components/InquiryForm";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductPhoto } from "@/components/ProductPhoto";
+import { TradeTerms } from "@/components/TradeTerms";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import { heroNotes } from "@/lib/productNotes";
 import {
@@ -16,6 +18,7 @@ import {
   sizeLabel,
   soldLabel,
 } from "@/lib/products";
+import { specsForProduct } from "@/lib/productSpecs";
 import { astmReport } from "@/lib/certs";
 import { site } from "@/lib/site";
 import { sizeGuideTargets } from "@/lib/sizeGuide";
@@ -51,6 +54,8 @@ export default async function ProductPage({
   const related = relatedProducts(product);
   const look = imageLookLabel(product);
   const notes = heroNotes[product.slug];
+  const mouldSpecs = specsForProduct(product);
+  const mmLabel = mouldSpecs[0]?.sizeLabel ?? "Mouth / base / height (mm)";
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -72,7 +77,7 @@ export default async function ProductPage({
     ["Paper box", product.withBox ? "Yes" : "No"],
     ...(product.thickBottom ? [["Base", "Thick bottom"]] : []),
     ...(product.finish ? [["Finish", product.finish]] : []),
-    ["Price", "Inquire"],
+    ["Price", QUOTE_LABEL],
     ["MOQ", `${site.moq} pcs`],
     ...(typeof product.sold === "number"
       ? [["Sold", soldLabel(product.sold)] as [string, string]]
@@ -128,36 +133,77 @@ export default async function ProductPage({
             ))}
           </dl>
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href="#inquiry"
-              className="inline-block rounded-full bg-accent px-5 py-2.5 text-sm text-paper hover:bg-accent/90"
-            >
-              Request a quote
-            </a>
+            <CtaLink href="#inquiry">{QUOTE_LABEL}</CtaLink>
             <WhatsAppLink className="inline-block rounded-full border border-line px-5 py-2.5 text-sm hover:bg-card" />
           </div>
         </div>
       </div>
 
-      <section className="mt-12 max-w-2xl">
+      <section className="mt-12 max-w-3xl">
         <h2 className="font-serif text-2xl">Sizes in millimetres</h2>
-        <p className="mt-3 text-sm leading-6 text-ink/75">
-          This listing is sold by the ounce. Mouth, base, height, water
-          capacity, and approximate wax fill for the standard moulds are in the{" "}
-          {sizeGuideTargets(product.shape).map((target, index) => (
-            <span key={target.href}>
-              {index > 0 ? " and the " : ""}
-              <Link href={target.href} className="text-accent hover:underline">
-                {target.label}
-              </Link>
-            </span>
-          ))}
-          .{" "}
-          {product.shape === "spout"
-            ? "This spout jar is not in those four series. Quote it from the ounces on this page."
-            : "Match the ounce here to the water capacity there. The coloured listing does not lock one mould number."}
-        </p>
+        {mouldSpecs.length > 0 ? (
+          <>
+            <div className="mt-4 overflow-x-auto rounded-2xl border border-line">
+              <table className="w-full text-left text-sm">
+                <thead className="bg-card text-xs uppercase tracking-[0.08em] text-muted">
+                  <tr>
+                    <th className="px-3 py-2">Listing</th>
+                    <th className="px-3 py-2">Mould</th>
+                    <th className="px-3 py-2">{mmLabel}</th>
+                    <th className="px-3 py-2">Water capacity (ml)</th>
+                    <th className="px-3 py-2">Jar weight (g)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {mouldSpecs.map((row) => (
+                    <tr key={`${row.oz}-${row.item.item}`}>
+                      <td className="px-3 py-2">{row.oz} oz</td>
+                      <td className="px-3 py-2">{row.item.item}</td>
+                      <td className="px-3 py-2">{row.mm}</td>
+                      <td className="px-3 py-2">{row.capacityMl}</td>
+                      <td className="px-3 py-2">{row.weightG}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-sm leading-6 text-ink/75">
+              Millimetre, millilitre and gram figures come from the{" "}
+              {sizeGuideTargets(product.shape).map((target, index) => (
+                <span key={target.href}>
+                  {index > 0 ? " and the " : ""}
+                  <Link href={target.href} className="text-accent hover:underline">
+                    {target.label}
+                  </Link>
+                </span>
+              ))}
+              . Each ounce is matched to the mould whose water capacity is
+              closest to the wax-fill rule on the Size Guide. The coloured
+              listing does not lock one mould number — confirm on the quote.
+              Wall thickness is not on the size sheet.
+            </p>
+          </>
+        ) : (
+          <p className="mt-3 text-sm leading-6 text-ink/75">
+            {product.shape === "spout"
+              ? "This spout jar is not in the four Size Guide series. Mouth, base, height, capacity and weight are confirmed on the quote. We do not publish millimetre figures that are not on the size sheet."
+              : "Mouth, base, height, water capacity and jar weight for the standard moulds are in the Size Guide. This listing does not lock one mould number. Confirm millimetres on the quote."}{" "}
+            {sizeGuideTargets(product.shape).map((target, index) => (
+              <span key={target.href}>
+                {index > 0 ? " " : ""}
+                <Link href={target.href} className="text-accent hover:underline">
+                  {target.label}
+                </Link>
+                .
+              </span>
+            ))}
+          </p>
+        )}
       </section>
+
+      <div className="mt-10 max-w-3xl">
+        <TradeTerms />
+      </div>
 
       <section className="mt-10 max-w-2xl">
         <h2 className="font-serif text-2xl">Hot wax</h2>
@@ -200,7 +246,7 @@ export default async function ProductPage({
       ) : null}
 
       <section id="inquiry" className="mt-16 scroll-mt-24">
-        <h2 className="font-serif text-3xl">Request a quote</h2>
+        <h2 className="font-serif text-3xl">Request a Quote</h2>
         <div className="mt-6 max-w-2xl rounded-2xl border border-line bg-card p-6">
           <InquiryForm variant="product" defaultSku={product.slug} />
         </div>

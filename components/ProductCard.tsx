@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { ProductPhoto } from "@/components/ProductPhoto";
 import { WhatsAppLink } from "@/components/WhatsAppLink";
 import {
@@ -50,13 +51,13 @@ export function ProductCard({
           {sizeLabel(product.sizesOz)}
         </p>
         <p className="text-sm text-ink/80">{priceLine(product)}</p>
-        <div className="mt-auto flex flex-wrap items-center gap-x-4 gap-y-1 pt-2">
-          <Link
+        <div className="mt-auto flex flex-wrap items-center gap-3 pt-3">
+          <CtaLink
             href={`/products/${product.slug}#inquiry`}
-            className="text-sm font-medium text-accent hover:underline"
+            className="px-4 py-2 text-xs"
           >
-            Request a quote
-          </Link>
+            {QUOTE_LABEL}
+          </CtaLink>
           <WhatsAppLink className="text-sm font-medium text-ink/80 hover:text-accent hover:underline" />
         </div>
       </div>

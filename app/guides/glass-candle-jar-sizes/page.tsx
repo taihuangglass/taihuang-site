@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
+import { getGuide } from "@/lib/guides";
 import { allSizes, products, sizeLabel } from "@/lib/products";
 import { site } from "@/lib/site";
 
+const guide = getGuide("glass-candle-jar-sizes");
+
 export const metadata: Metadata = {
-  title: "Glass candle jar sizes",
-  description:
-    "The 15 finished Taihuang listings grouped by US fluid ounce. Millimetre mould sizes are in the Size Guide.",
+  title: guide.title,
+  description: guide.description,
   alternates: { canonical: "/guides/glass-candle-jar-sizes" },
 };
 
@@ -104,10 +107,11 @@ export default function SizesGuidePage() {
         . The ASTM C149 report names two sample sizes. Ask on the quote if you
         need a report for the ounce you will order.
       </p>
-      <p className="mt-6">
+      <p className="mt-6 flex flex-wrap gap-3">
+        <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
         <Link
           href="/products"
-          className="text-sm font-medium text-accent hover:underline"
+          className="rounded-full border border-line px-5 py-2.5 text-sm hover:bg-card"
         >
           Filter the catalog by size
         </Link>

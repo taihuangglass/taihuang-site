@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/packaging",
     "/custom",
     "/about",
+    "/faq",
     "/contact",
     "/guides",
     ...guides.map((guide) => guidePath(guide.slug)),

@@ -23,7 +23,7 @@ export function relatedProducts(product: Product, limit = 3): Product[] {
 }
 
 export function priceLine(product: Product): string {
-  return `Inquire · MOQ ${product.moq} pcs`;
+  return `Request a Quote · MOQ ${product.moq} pcs`;
 }
 
 export function sizeLabel(sizes: number[]): string {
@@ -31,10 +31,50 @@ export function sizeLabel(sizes: number[]): string {
   return sizes.map((s) => `${s} oz`).join(" / ");
 }
 
+const productMeta: Record<string, string> = {
+  "matte-white-square-thick-bottom":
+    "White square matte thick-bottom glass candle jar from Xuzhou. Empty vessel in 8, 10, 12 and 16 oz. Factory-direct, MOQ 240 pcs. Free samples. Request a Quote.",
+  "black-luxury-lid-box":
+    "Black glass candle jar with lid and paper box from Xuzhou. Empty vessel in 3, 8 and 10 oz. Factory-direct, free stock samples, MOQ 240 pcs. Request a Quote.",
+  "amber-square-lids":
+    "Amber square glass candle jar with lid from Xuzhou. Empty vessel in 4, 8 and 12 oz. Factory-direct colors, free stock samples, MOQ 240 pcs. Request a Quote.",
+  "black-champagne-gold":
+    "Black and champagne gold glass candle jar from Xuzhou. Empty vessel in 5, 8, 10 and 12 oz. Factory-direct, free stock samples, MOQ 240 pcs. Request a Quote.",
+  "iridescent-clear-pink-black":
+    "Iridescent extra-large glass candle jar in clear, pink or black from Xuzhou. Empty 8, 10 and 12 oz vessel. Free stock samples, MOQ 240 pcs. Request a Quote.",
+  "bell-jar-lid-box":
+    "Luxury bell glass candle jar with lid and paper box from Xuzhou. Empty 8 oz vessel. Factory-direct, free stock samples, MOQ 240 pcs per color. Request a Quote.",
+  "clear-black-blue-small":
+    "Clear, black or blue glass candle jar from Xuzhou. Empty vessel in 3, 4 and 8 oz. Factory-direct, free stock samples, MOQ 240 pcs per color. Request a Quote.",
+  "clear-gray-lid":
+    "Transparent gray glass candle jar with lid from Xuzhou. Empty vessel in 6, 8, 10, 12 and 14 oz. Factory-direct, free stock samples, MOQ 240 pcs. On request.",
+  "amber-square-lid-box":
+    "Amber square glass candle jar with lid and paper box from Xuzhou. Empty vessel in 4, 8 and 10 oz. Factory-direct, free stock samples, MOQ 240 pcs. On request.",
+  "brown-black-lid":
+    "Brown or black glass candle jar with lid from Xuzhou. Empty vessel in 4, 8 and 12 oz. Factory-direct, free stock samples, MOQ 240 pcs per color. On request.",
+  "amber-spout-massage":
+    "Amber massage glass candle jar with pouring spout from Xuzhou. Empty vessel in 8 and 12 oz. Factory-direct, free stock samples, MOQ 240 pcs. Request a Quote.",
+  "iridescent-clear-lid":
+    "Iridescent extra-large clear glass candle jar with lid from Xuzhou. Empty vessel; capacity on quote. Factory-direct, free stock samples, MOQ 240 pcs. Email us.",
+  "amber-empty-spout-8-12":
+    "Empty amber glass candle jar with pouring spout from Xuzhou. 8 oz and 12 oz vessel, no lid or box. Factory-direct, free stock samples, MOQ 240 pcs. On request.",
+  "transparent-amber-glass-lid-box":
+    "Transparent amber glass candle jar with glass lid and paper box from Xuzhou. Empty 7 oz and 12 oz vessel. Free stock samples, MOQ 240 pcs. Request a Quote.",
+  "black-glass-lid-box":
+    "Black glass candle jar with glass lid and paper box from Xuzhou. Empty 7 oz and 12 oz vessel. Factory-direct, free stock samples, MOQ 240 pcs. Request a Quote.",
+};
+
 export function productDescription(product: Product): string {
-  const lid = product.withLid ? "Lid on this listing." : "Jar without a lid on this listing.";
-  const box = product.withBox ? " Paper box included." : "";
-  return `Empty ${product.title}. ${sizeLabel(product.sizesOz)}. ${lid}${box} MOQ ${product.moq} pcs. Price on inquiry.`;
+  const text = productMeta[product.slug];
+  if (!text) {
+    throw new Error(`Missing 150–160 char meta description for ${product.slug}`);
+  }
+  if (text.length < 150 || text.length > 160) {
+    throw new Error(
+      `Meta description for ${product.slug} is ${text.length} chars (need 150–160)`,
+    );
+  }
+  return text;
 }
 
 export function colorLabel(color: string): string {

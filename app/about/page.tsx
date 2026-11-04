@@ -6,7 +6,8 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About the factory",
-  description: `${site.legalName} in Xuzhou, Jiangsu. Empty glass candle vessels. ASTM C149 sample test and supplier coating report.`,
+  description:
+    "Xuzhou Taihuang Glass Products Co., Ltd. makes empty glass candle jars. ASTM C149 thermal shock report and supplier RoHS coating report. Email us. MOQ 240 pcs.",
   alternates: { canonical: "/about" },
 };
 
@@ -72,6 +73,7 @@ export default function AboutPage() {
             Colored finishes can use RoHS-compliant water-based glass paint.
             Supplier test report available.
           </p>
+          <p>{coatingReport.note}</p>
         </CertCard>
       </div>
     </div>

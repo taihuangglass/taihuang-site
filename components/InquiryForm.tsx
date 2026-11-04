@@ -173,9 +173,9 @@ export function InquiryForm({
       <button
         type="submit"
         disabled={pending}
-        className="rounded-full bg-accent px-5 py-2.5 text-sm text-paper hover:bg-accent/90 disabled:opacity-60"
+        className="rounded-full bg-cta px-5 py-2.5 text-sm font-semibold text-cta-ink shadow-sm hover:bg-cta-hover disabled:opacity-60"
       >
-        {pending ? "Sending…" : "Request a quote"}
+        {pending ? "Sending…" : "Request a Quote"}
       </button>
     </form>
   );

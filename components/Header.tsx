@@ -29,10 +29,10 @@ export function Header() {
           <WhatsAppLink className="rounded-full border border-line px-3 py-2 text-sm text-ink hover:bg-card sm:px-4" />
           <Link
             href="/contact"
-            className="rounded-full bg-accent px-3 py-2 text-sm text-paper hover:bg-accent/90 sm:px-4"
+            className="rounded-full bg-cta px-3 py-2 text-sm font-semibold text-cta-ink shadow-sm hover:bg-cta-hover sm:px-4"
           >
             <span className="sm:hidden">Quote</span>
-            <span className="hidden sm:inline">Request a quote</span>
+            <span className="hidden sm:inline">Request a Quote</span>
           </Link>
         </div>
       </div>

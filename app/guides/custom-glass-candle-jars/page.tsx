@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { coatingReport } from "@/lib/certs";
+import { getGuide } from "@/lib/guides";
 import { site } from "@/lib/site";
 
+const guide = getGuide("custom-glass-candle-jars");
+
 export const metadata: Metadata = {
-  title: "Custom glass candle jars",
-  description:
-    "Private-label empty glass candle jars from Xuzhou. Color, silk screen or decal, bamboo wood or metal lids, and paper boxes. MOQ 240 pcs.",
+  title: guide.title,
+  description: guide.description,
   alternates: { canonical: "/guides/custom-glass-candle-jars" },
 };
 
@@ -65,6 +68,9 @@ export default function CustomGuidePage() {
         {coatingReport.result} Taihuang jars are not described as SGS
         certified.
       </p>
+      <p className="mt-4 text-base leading-7 text-ink/80">
+        {coatingReport.note}
+      </p>
       <p className="mt-4">
         <a
           href={coatingReport.href}
@@ -82,12 +88,7 @@ export default function CustomGuidePage() {
         {site.email}.
       </p>
       <p className="mt-6 flex flex-wrap gap-3">
-        <Link
-          href="/custom"
-          className="rounded-full bg-accent px-5 py-2.5 text-sm text-paper hover:bg-accent/90"
-        >
-          Open the OEM form
-        </Link>
+        <CtaLink href="/custom">{QUOTE_LABEL}</CtaLink>
         <Link
           href="/packaging"
           className="rounded-full border border-line px-5 py-2.5 text-sm hover:bg-card"

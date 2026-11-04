@@ -5,7 +5,8 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: `Request a quote from ${site.legalName}. Email, WhatsApp, and WeChat.`,
+  description:
+    "Request a Quote from Xuzhou Taihuang Glass for empty glass candle jars. Email taihuangal@outlook.com. Free stock samples, MOQ 240, 10-day production. WeChat.",
   alternates: { canonical: "/contact" },
 };
 
@@ -14,7 +15,7 @@ export default function ContactPage() {
     <div className="mx-auto grid max-w-6xl gap-12 px-5 py-12 md:grid-cols-2 md:px-8">
       <div>
         <p className="text-xs uppercase tracking-[0.16em] text-muted">Contact</p>
-        <h1 className="mt-2 font-serif text-4xl">Request a quote</h1>
+        <h1 className="mt-2 font-serif text-4xl">Request a Quote</h1>
         <p className="mt-3 text-ink/75">
           Empty vessels only. MOQ {site.moq} pcs. Samples are available on
           request.

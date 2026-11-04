@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { astmReport } from "@/lib/certs";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
+import { astmReport, coatingReport } from "@/lib/certs";
+import { getGuide } from "@/lib/guides";
 import { site } from "@/lib/site";
 
+const guide = getGuide("heat-resistant-glass-candle-jars");
+
 export const metadata: Metadata = {
-  title: "Heat-resistant glass candle jars",
-  description:
-    "Every Taihuang catalog jar is a heat-resistant candle jar. The public ASTM C149 report lists two models. We test the size you order.",
+  title: guide.title,
+  description: guide.description,
   alternates: { canonical: "/guides/heat-resistant-glass-candle-jars" },
 };
 
@@ -25,7 +28,7 @@ const faqs = [
   },
   {
     q: "Are the jars SGS certified?",
-    a: "No. A supplier RoHS report covers one water-based glass paint, not the jars. Colored finishes can use that paint. The jar test we publish is the ASTM C149 report.",
+    a: `No. A supplier RoHS report covers one water-based glass paint, not the jars. Colored finishes can use that paint. ${coatingReport.note} The jar test we publish is the ASTM C149 report.`,
   },
 ];
 
@@ -183,12 +186,7 @@ export default function HeatGuidePage() {
         You fill the candle. We make the empty vessel. Price is on inquiry.
       </p>
       <p className="mt-6 flex flex-wrap gap-3">
-        <Link
-          href="/contact"
-          className="rounded-full bg-accent px-5 py-2.5 text-sm text-paper hover:bg-accent/90"
-        >
-          Request a quote
-        </Link>
+        <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
         <Link
           href="/products"
           className="rounded-full border border-line px-5 py-2.5 text-sm hover:bg-card"

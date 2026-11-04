@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { PackagingMedia } from "@/components/PackagingMedia";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Lids & Packaging",
   description:
-    "Optional bamboo, wood, and metal lids plus custom folding gift boxes with empty glass candle jar orders. MOQ 240 pcs.",
+    "Optional bamboo, wood, metal and glass lids plus custom folding boxes with Taihuang empty glass candle jar orders. Free stock samples, MOQ 240 pcs. On request.",
   alternates: { canonical: "/packaging" },
 };
 
@@ -26,12 +26,9 @@ export default function PackagingPage() {
         Ask for lids or a custom box on the inquiry form. Sample artwork in the
         gift-box video is a customer print, not the Taihuang brand.
       </p>
-      <Link
-        href="/contact"
-        className="mt-8 inline-block rounded-full bg-accent px-5 py-2.5 text-sm text-paper hover:bg-accent/90"
-      >
-        Request a quote
-      </Link>
+      <CtaLink href="/contact" className="mt-8">
+        {QUOTE_LABEL}
+      </CtaLink>
     </div>
   );
 }

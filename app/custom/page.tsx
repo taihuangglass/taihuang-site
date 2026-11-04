@@ -1,18 +1,19 @@
 import type { Metadata } from "next";
 import { InquiryForm } from "@/components/InquiryForm";
+import { coatingReport } from "@/lib/certs";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Custom OEM",
   description:
-    "OEM empty glass candle jars: color, bottle logo, bamboo wood or metal lids, and paper boxes. MOQ 240 pcs.",
+    "OEM empty glass candle jars from Xuzhou: custom color, bottle logo, bamboo wood or metal lids, and paper boxes. Free stock samples, MOQ 240 pcs. Quote by email.",
   alternates: { canonical: "/custom" },
 };
 
 const blocks = [
   {
     title: "Color",
-    body: "Solid spray, frosted, iridescent, or a pantone you send. Colored finishes can use RoHS-compliant water-based glass paint.",
+    body: `Solid spray, frosted, iridescent, or a pantone you send. Colored finishes can use RoHS-compliant water-based glass paint. ${coatingReport.note}`,
   },
   {
     title: "Bottle logo",
@@ -46,7 +47,7 @@ export default function CustomPage() {
         ))}
       </div>
       <section className="mt-14 max-w-2xl">
-        <h2 className="font-serif text-3xl">Request OEM</h2>
+        <h2 className="font-serif text-3xl">Request a Quote</h2>
         <div className="mt-6 rounded-2xl border border-line bg-card p-6">
           <InquiryForm variant="custom" defaultSku="Custom OEM" />
         </div>

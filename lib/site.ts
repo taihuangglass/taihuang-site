@@ -29,7 +29,7 @@ export const site = {
     "Zhangji Town, Tongshan District, Xuzhou City, Jiangsu Province, China",
   moq: 240,
   description:
-    "Empty glass candle jars and vessels for candle brands, private label, and wholesale. Factory in Xuzhou, Jiangsu. OEM color, logo, lids, and paper boxes. Price on inquiry. MOQ 240 pcs.",
+    "Taihuang Glass: factory-direct glass candle jars from Xuzhou, China. Custom colors, logos and lids. Free stock samples, MOQ 240 pcs, 10-day production.",
   get url() {
     return resolveSiteUrl();
   },
@@ -43,5 +43,6 @@ export const nav = [
   { href: "/packaging", label: "Packaging" },
   { href: "/custom", label: "Custom OEM" },
   { href: "/about", label: "About" },
+  { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
 ] as const;

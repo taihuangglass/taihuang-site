@@ -1,14 +1,16 @@
 import { Suspense } from "react";
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductFilters } from "@/components/ProductFilters";
+import { TradeTerms } from "@/components/TradeTerms";
 import { filterProducts, hasActiveFilters, parseFilters } from "@/lib/filters";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Empty glass candle jars",
   description:
-    "Fifteen empty glass candle jars and vessels. Filter by shape, color, size, and lid. Price on inquiry. MOQ 240 pcs.",
+    "Factory-direct empty glass candle jars from Xuzhou. Filter by shape, color, size and lid. Free stock samples; MOQ 240 pcs per size per color. Request a Quote.",
   alternates: { canonical: "/products" },
 };
 
@@ -27,7 +29,8 @@ export default async function ProductsPage({
       <p className="text-xs uppercase tracking-[0.16em] text-muted">Catalog</p>
       <h1 className="mt-2 font-serif text-4xl">Empty glass candle jars</h1>
       <p className="mt-3 max-w-2xl text-ink/75">
-        Vessels only. You fill the candle. Every SKU is Inquire, MOQ 240 pcs.
+        Vessels only. You fill the candle. Every SKU is Request a Quote, MOQ 240
+        pcs per size per color.
         See{" "}
         <Link href="/guides/glass-candle-jar-sizes" className="text-accent hover:underline">
           sizes in ounces
@@ -45,6 +48,12 @@ export default async function ProductsPage({
         </Link>
         .
       </p>
+      <div className="mt-6">
+        <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
+      </div>
+      <div className="mt-8 max-w-3xl">
+        <TradeTerms />
+      </div>
       <section className="mt-8 max-w-2xl">
         <h2 className="font-serif text-2xl">Newer listings</h2>
         <ul className="mt-3 space-y-2 text-sm leading-6 text-ink/80">

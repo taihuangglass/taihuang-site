@@ -23,4 +23,5 @@ export const coatingReport = {
   sample: "water-based glass paint LH-8388H",
   client: "Baoying County Long Hui Glass Decoration Materials Co., Ltd.",
   result: "RoHS pass for that paint sample.",
+  note: "The RoHS test report is issued under our paint supplier's name, because the supplier carries out the testing on the coating. We use this certified paint on our jars. The report is available on request.",
 } as const;

@@ -2,6 +2,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { guidePath, guides, lidGuideSlugs } from "@/lib/guides";
 import { astmReport } from "@/lib/certs";
 import { products } from "@/lib/products";
@@ -12,7 +13,7 @@ import { SizeGuideClient } from "./SizeGuideClient";
 export const metadata: Metadata = {
   title: "Candle jar size guide",
   description:
-    "Mouth, base, and height in millimetres, water-measured capacity, and approximate wax fill for 101 Taihuang glass candle jar moulds in four series.",
+    "Mouth, base and height in millimetres, water capacity in ml and jar weight in grams for 101 Taihuang glass candle jar moulds. Free stock samples, MOQ 240.",
   alternates: { canonical: "/size-guide" },
 };
 
@@ -179,12 +180,7 @@ export default function SizeGuidePage() {
             Download the full size &amp; shape catalog (PDF)
           </a>
         ) : null}
-        <Link
-          href="/contact"
-          className="rounded-full border border-line px-5 py-2.5 text-sm hover:bg-card"
-        >
-          Request a quote
-        </Link>
+        <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
       </div>
     </div>
   );

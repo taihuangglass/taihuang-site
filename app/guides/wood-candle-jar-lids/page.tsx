@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { LidGuide } from "@/components/LidGuide";
+import { getGuide } from "@/lib/guides";
+
+const guide = getGuide("wood-candle-jar-lids");
 
 export const metadata: Metadata = {
-  title: "Wood candle jar lids",
-  description:
-    "Wood lids for empty glass candle jars from Taihuang Glass. Logo engraving available. Silicone gaskets available. MOQ 240 pcs.",
+  title: guide.title,
+  description: guide.description,
   alternates: { canonical: "/guides/wood-candle-jar-lids" },
 };
 

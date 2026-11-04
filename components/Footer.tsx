@@ -15,7 +15,7 @@ export function Footer() {
         </div>
         <div>
           <p className="text-xs uppercase tracking-[0.16em] text-paper/50">
-            Inquire
+            Request a Quote
           </p>
           <ul className="mt-3 space-y-2 text-sm">
             <li>

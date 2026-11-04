@@ -1,12 +1,16 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
+import { FaqBlock, FaqJsonLd } from "@/components/FaqBlock";
 import { PackagingMedia } from "@/components/PackagingMedia";
 import { ProductCard } from "@/components/ProductCard";
+import { TradeTerms } from "@/components/TradeTerms";
 import { products } from "@/lib/products";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
+  description: site.description,
   alternates: { canonical: "/" },
 };
 
@@ -53,17 +57,14 @@ export default function Home() {
             Price on inquiry. MOQ {site.moq} pcs. Not a candle shop.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
+            <CtaLink href="/contact" variant="on-dark">
+              {QUOTE_LABEL}
+            </CtaLink>
             <Link
               href="/products"
-              className="rounded-full bg-paper px-5 py-2.5 text-sm text-ink hover:bg-card"
+              className="rounded-full bg-paper px-5 py-2.5 text-sm font-medium text-ink hover:bg-card"
             >
               View vessels
-            </Link>
-            <Link
-              href="/contact"
-              className="rounded-full border border-paper/50 px-5 py-2.5 text-sm text-paper hover:bg-paper/10"
-            >
-              Request a quote
             </Link>
           </div>
         </div>
@@ -167,19 +168,31 @@ export default function Home() {
           . That page has the ASTM C149 report and the inquiry details.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
+          <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
           <Link
             href="/about"
             className="rounded-full border border-line px-5 py-2.5 text-sm hover:bg-card"
           >
             About the factory
           </Link>
-          <Link
-            href="/contact"
-            className="rounded-full bg-accent px-5 py-2.5 text-sm text-paper hover:bg-accent/90"
-          >
-            Request a quote
-          </Link>
         </div>
+      </section>
+
+      <section className="border-t border-line bg-card">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:px-8">
+          <TradeTerms />
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-16 md:px-8">
+        <FaqJsonLd />
+        <FaqBlock heading="Questions buyers ask" />
+        <Link
+          href="/faq"
+          className="mt-6 inline-block text-sm font-medium text-accent hover:underline"
+        >
+          All FAQ
+        </Link>
       </section>
     </>
   );

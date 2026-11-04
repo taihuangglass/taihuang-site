@@ -1,12 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
+import { getGuide } from "@/lib/guides";
 import { site } from "@/lib/site";
 import { sizeItems, waxFill, maxFill } from "@/lib/sizeGuide";
 
+const guide = getGuide("8-oz-candle-jar-size-guide");
+
 export const metadata: Metadata = {
   title: "8 oz candle jar size guide: water capacity vs wax fill",
-  description:
-    "How to read candle jar water capacity vs wax fill. Why 8 oz is a marketing size, the 70–80% rule of thumb, and real Taihuang jar sizes in millimetres.",
+  description: guide.description,
   alternates: { canonical: "/guides/8-oz-candle-jar-size-guide" },
 };
 
@@ -91,6 +94,9 @@ export default function EightOzGuidePage() {
           Size Guide
         </Link>
         . Empty jars only. MOQ {site.moq} pcs. Price on inquiry.
+      </p>
+      <p className="mt-6">
+        <CtaLink href="/contact">{QUOTE_LABEL}</CtaLink>
       </p>
     </div>
   );
