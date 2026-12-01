@@ -41,7 +41,7 @@ const productMeta: Record<string, string> = {
   "black-champagne-gold":
     "Black and champagne gold glass candle jar from Xuzhou. Empty vessel in 5, 8, 10 and 12 oz. Factory-direct, free stock samples, MOQ 240 pcs. Request a Quote.",
   "iridescent-clear-pink-black":
-    "Iridescent extra-large glass candle jar in clear, pink or black from Xuzhou. Empty 8, 10 and 12 oz vessel. Free stock samples, MOQ 240 pcs. Request a Quote.",
+    "彩虹色蜡烛罐. Iridescent extra-large empty jar in clear, pink or black from Xuzhou. 8, 10 and 12 oz. No lid or box. Free stock samples, MOQ 240 pcs. Request a Quote.",
   "bell-jar-lid-box":
     "Luxury bell glass candle jar with lid and paper box from Xuzhou. Empty 8 oz vessel. Factory-direct, free stock samples, MOQ 240 pcs per color. Request a Quote.",
   "clear-black-blue-small":
@@ -55,7 +55,7 @@ const productMeta: Record<string, string> = {
   "amber-spout-massage":
     "Amber massage glass candle jar with pouring spout from Xuzhou. Empty vessel in 8 and 12 oz. Factory-direct, free stock samples, MOQ 240 pcs. Request a Quote.",
   "iridescent-clear-lid":
-    "Iridescent extra-large clear glass candle jar with lid from Xuzhou. Empty vessel; capacity on quote. Factory-direct, free stock samples, MOQ 240 pcs. Email us.",
+    "彩虹色蜡烛罐. Clear iridescent extra-large empty jar with a lid from Xuzhou. Capacity on quote. Empty vessel. No paper box. Free stock samples, MOQ 240 pcs. Email us.",
   "amber-empty-spout-8-12":
     "Empty amber glass candle jar with pouring spout from Xuzhou. 8 oz and 12 oz vessel, no lid or box. Factory-direct, free stock samples, MOQ 240 pcs. On request.",
   "transparent-amber-glass-lid-box":

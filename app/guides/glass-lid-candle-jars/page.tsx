@@ -27,11 +27,12 @@ export default function GlassLidCandleJarsPage() {
         琥珀色带盖蜡烛罐
       </h1>
       <p className="mt-4 text-base leading-7 text-ink/80">
-        Empty amber and black candle jars with a glass lid and a paper box, in
-        7 oz and 12 oz. The amber spout jar on this page is the massage candle
-        jar, 8 oz and 12 oz, with no lid and no box. You fill the wax. They are
-        heat-resistant candle jars, the same as every jar on this site. Minimum
-        order {site.moq} pcs. Price is on inquiry.
+        徐州工厂直接供货，批发空罐。Empty amber and black candle jars with a
+        glass lid and a paper box, in 7 oz and 12 oz. The amber spout jar on
+        this page is the massage candle jar, 8 oz and 12 oz, with no lid and no
+        box. You fill the wax. They are heat-resistant candle jars, the same as
+        every jar on this site. Minimum order {site.moq} pcs. Price is on
+        inquiry.
       </p>
 
       <h2 className="mt-12 font-serif text-3xl">琥珀色带盖蜡烛罐</h2>

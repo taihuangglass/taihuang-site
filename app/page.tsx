@@ -55,6 +55,10 @@ export default function Home() {
             太黄玻璃蜡烛罐
           </h1>
           <p className="mt-4 max-w-xl text-base text-paper/85 md:text-lg">
+            太黄玻璃在徐州做空玻璃蜡烛罐。颜色、瓶标、盖子和纸盒可配。起订{" "}
+            {site.moq} 只，价格询价。
+          </p>
+          <p className="mt-3 max-w-xl text-base text-paper/85 md:text-lg">
             Taihuang Glass makes empty glass candle jars in Xuzhou. You fill
             the wax. Color, logo, lids, and paper boxes. Price on inquiry. MOQ{" "}
             {site.moq} pcs.

@@ -57,18 +57,6 @@ export default async function ProductPage({
   const mouldSpecs = specsForProduct(product);
   const mmLabel = mouldSpecs[0]?.sizeLabel ?? "Mouth / base / height (mm)";
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.title,
-    description: productDescription(product),
-    image: product.image.startsWith("http")
-      ? product.image
-      : `${site.url}${product.image}`,
-    brand: site.brand,
-    manufacturer: site.legalName,
-  };
-
   const specs = [
     ["Colors", product.colors.map(colorLabel).join(", ")],
     ["Shape", product.shape],
@@ -86,10 +74,6 @@ export default async function ProductPage({
 
   return (
     <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
       <p className="text-sm text-muted">
         <Link href="/products" className="hover:text-ink">
           Products
