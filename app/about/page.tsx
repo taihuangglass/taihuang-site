@@ -5,9 +5,9 @@ import { astmReport, coatingReport } from "@/lib/certs";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About the factory",
+  title: "太黄玻璃",
   description:
-    "Xuzhou Taihuang Glass Products Co., Ltd. makes empty glass candle jars. ASTM C149 thermal shock report and supplier RoHS coating report. Email us. MOQ 240 pcs.",
+    "太黄玻璃 is Xuzhou Taihuang Glass Products Co., Ltd. Empty glass candle jars. ASTM C149 thermal shock report and supplier RoHS coating report. Email us. MOQ 240.",
   alternates: { canonical: "/about" },
 };
 
@@ -15,11 +15,12 @@ export default function AboutPage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
       <p className="text-xs uppercase tracking-[0.16em] text-muted">Factory</p>
-      <h1 className="mt-2 font-serif text-4xl">{site.legalName}</h1>
+      <h1 className="mt-2 font-serif text-4xl">太黄玻璃</h1>
       <p className="mt-4 max-w-2xl text-base leading-7 text-ink/80">
-        We make empty glass candle jars and vessels in Xuzhou, Jiangsu, for
-        candle brands, private label, and wholesale. Forming, spray or frost,
-        print, lids, and paper boxes. You fill the wax.
+        太黄 is {site.legalName}. We make empty glass candle jars in Xuzhou,
+        Jiangsu, for candle brands and wholesale. Forming, spray or frost,
+        print, lids, and paper boxes. You fill the wax. MOQ {site.moq} pcs.
+        Price on inquiry.
       </p>
       <p className="mt-3 max-w-2xl text-base leading-7 text-ink/80">
         {site.address}

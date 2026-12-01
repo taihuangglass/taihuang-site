@@ -15,8 +15,8 @@ export default function WoodLidsGuide() {
     <LidGuide
       current="wood-candle-jar-lids"
       eyebrow="Lids"
-      title="Wood candle jar lids"
-      intro="Wood lids for empty glass candle jars. Fit is matched to the jar mouth on the quote."
+      title="带木盖的黑色蜡烛罐"
+      intro="Wood lids for empty black glass candle jars. The black jars are in the catalog; the wood lid is matched to the jar mouth on the quote. Empty jars only. MOQ 240. Price on inquiry."
       options={["Wood", "Wood grain"]}
     />
   );

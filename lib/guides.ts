@@ -7,15 +7,15 @@ export const guides = [
   },
   {
     slug: "glass-lid-candle-jars",
-    title: "Glass lid candle jars",
+    title: "琥珀色带盖蜡烛罐",
     description:
-      "Empty 7 oz and 12 oz glass-lid candle jars with paper box from Xuzhou. Heat-resistant vessels, custom color. Free stock samples, MOQ 240 pcs. Request a Quote.",
+      "琥珀色带盖蜡烛罐. Empty 7 and 12 oz glass-lid jars with paper box from Xuzhou. Heat-resistant vessels, custom color. Free stock samples, MOQ 240 pcs. Request a Quote.",
   },
   {
     slug: "glass-candle-jar-sizes",
-    title: "Glass candle jar sizes",
+    title: "蜡烛罐尺寸表",
     description:
-      "Taihuang empty glass candle jar sizes from 3 oz to 16 oz. Millimetre mouth, base, height and water capacity are in the Size Guide. MOQ 240 pcs. Request a Quote.",
+      "蜡烛罐尺寸表. Empty glass candle jar sizes from 3 oz to 16 oz. The 6 oz listing is the transparent gray jar with a lid. Millimetres in the Size Guide. MOQ 240 pcs.",
   },
   {
     slug: "8-oz-candle-jar-size-guide",
@@ -43,9 +43,9 @@ export const guides = [
   },
   {
     slug: "wood-candle-jar-lids",
-    title: "Wood candle jar lids",
+    title: "带木盖的黑色蜡烛罐",
     description:
-      "Wood and wood-grain lids for Taihuang empty glass candle jars. Logo engraving and silicone gaskets available. Free stock samples, MOQ 240 pcs. Request a Quote.",
+      "带木盖的黑色蜡烛罐. Wood and wood-grain lids for empty black glass candle jars, matched to the mouth on the quote. Free stock samples, MOQ 240 pcs. Request a Quote.",
   },
 ] as const;
 

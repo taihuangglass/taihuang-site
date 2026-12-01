@@ -10,7 +10,9 @@ import { products } from "@/lib/products";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  description: site.description,
+  title: "太黄玻璃蜡烛罐",
+  description:
+    "太黄玻璃蜡烛罐. Taihuang Glass: factory-direct empty jars from Xuzhou, China. Custom colors, logos and lids. Free stock samples, MOQ 240 pcs, 10-day production.",
   alternates: { canonical: "/" },
 };
 
@@ -50,11 +52,12 @@ export default function Home() {
             {site.tagline}
           </p>
           <h1 className="mt-3 max-w-3xl font-serif text-4xl leading-tight text-paper md:text-6xl">
-            Empty glass candle jars for brands that fill their own.
+            太黄玻璃蜡烛罐
           </h1>
           <p className="mt-4 max-w-xl text-base text-paper/85 md:text-lg">
-            Factory vessels from Xuzhou. Color, logo, lids, and paper boxes.
-            Price on inquiry. MOQ {site.moq} pcs. Not a candle shop.
+            Taihuang Glass makes empty glass candle jars in Xuzhou. You fill
+            the wax. Color, logo, lids, and paper boxes. Price on inquiry. MOQ{" "}
+            {site.moq} pcs.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <CtaLink href="/contact" variant="on-dark">

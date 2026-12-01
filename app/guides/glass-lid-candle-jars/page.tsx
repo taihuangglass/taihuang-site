@@ -24,18 +24,17 @@ export default function GlassLidCandleJarsPage() {
         For candle brands
       </p>
       <h1 className="mt-2 font-serif text-4xl leading-tight">
-        Glass lid candle jars
+        琥珀色带盖蜡烛罐
       </h1>
       <p className="mt-4 text-base leading-7 text-ink/80">
-        Two catalog jars ship with a glass lid and a paper box, in 7 oz and
-        12 oz. They are empty. You fill the wax. They are heat-resistant
-        candle jars, the same as every jar on this site. Minimum order{" "}
-        {site.moq} pcs. Price is on inquiry.
+        Empty amber and black candle jars with a glass lid and a paper box, in
+        7 oz and 12 oz. The amber spout jar on this page is the massage candle
+        jar, 8 oz and 12 oz, with no lid and no box. You fill the wax. They are
+        heat-resistant candle jars, the same as every jar on this site. Minimum
+        order {site.moq} pcs. Price is on inquiry.
       </p>
 
-      <h2 className="mt-12 font-serif text-3xl">
-        Transparent amber, glass lid and box
-      </h2>
+      <h2 className="mt-12 font-serif text-3xl">琥珀色带盖蜡烛罐</h2>
       <p className="mt-4 text-base leading-7 text-ink/80">
         <Link
           href="/products/transparent-amber-glass-lid-box"
@@ -47,7 +46,7 @@ export default function GlassLidCandleJarsPage() {
         part of this listing.
       </p>
 
-      <h2 className="mt-12 font-serif text-3xl">Black, glass lid and box</h2>
+      <h2 className="mt-12 font-serif text-3xl">带盖黑色玻璃蜡烛罐</h2>
       <p className="mt-4 text-base leading-7 text-ink/80">
         <Link
           href="/products/black-glass-lid-box"
@@ -59,7 +58,7 @@ export default function GlassLidCandleJarsPage() {
         part of this listing.
       </p>
 
-      <h2 className="mt-12 font-serif text-3xl">Amber spout jar</h2>
+      <h2 className="mt-12 font-serif text-3xl">按摩蜡烛罐</h2>
       <p className="mt-4 text-base leading-7 text-ink/80">
         The spout jar is a different shape. It does not have a glass lid or a
         paper box.{" "}

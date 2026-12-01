@@ -11,9 +11,9 @@ import { catalogPdf, sizeItems } from "@/lib/sizeGuide";
 import { SizeGuideClient } from "./SizeGuideClient";
 
 export const metadata: Metadata = {
-  title: "Candle jar size guide",
+  title: "蜡烛罐尺寸表",
   description:
-    "Mouth, base and height in millimetres, water capacity in ml and jar weight in grams for 101 Taihuang glass candle jar moulds. Free stock samples, MOQ 240.",
+    "蜡烛罐尺寸表. Mouth, base and height in millimetres, water capacity in ml and jar weight in grams for 101 moulds. 6 oz is transparent gray. Free samples, MOQ 240.",
   alternates: { canonical: "/size-guide" },
 };
 
@@ -26,16 +26,16 @@ export default function SizeGuidePage() {
   return (
     <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
       <p className="text-xs uppercase tracking-[0.16em] text-muted">Size Guide</p>
-      <h1 className="mt-2 font-serif text-4xl leading-tight">
-        Glass candle jar size guide
-      </h1>
+      <h1 className="mt-2 font-serif text-4xl leading-tight">蜡烛罐尺寸表</h1>
       <p className="mt-4 max-w-3xl text-base leading-7 text-ink/80">
-        {sizeItems.length} moulds in four series. Each row shows the mould photo
-        from the size and shape catalog. Sizes are mouth / base /
-        height in millimetres (diameter × height for the glass lid series).
-        Capacity is measured with water. A dash means the figure is not on our
-        size sheet; ask on the quote. Empty jars only. MOQ {site.moq} pcs.
-        Price on inquiry.
+        Candle jar size chart. {sizeItems.length} moulds in four series. Each
+        row shows the mould photo from the size and shape catalog. Sizes are
+        mouth / base / height in millimetres (diameter × height for the glass
+        lid series). Capacity is measured with water. A dash means the figure
+        is not on our size sheet; ask on the quote. The 6 oz finished listing
+        is the transparent gray jar with a lid. Amber jars with a lid are 4 oz,
+        7 oz, 8 oz, 10 oz, or 12 oz, depending on the listing. Empty jars only.
+        MOQ {site.moq} pcs. Price on inquiry.
       </p>
 
       <section className="mt-6 max-w-3xl rounded-2xl border border-line bg-card p-5 text-sm leading-6 text-ink/80">

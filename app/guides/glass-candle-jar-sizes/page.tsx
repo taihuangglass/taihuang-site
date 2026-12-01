@@ -26,17 +26,17 @@ export default function SizesGuidePage() {
       <p className="mt-6 text-xs uppercase tracking-[0.16em] text-muted">
         Capacities
       </p>
-      <h1 className="mt-2 font-serif text-4xl leading-tight">
-        Glass candle jar sizes
-      </h1>
+      <h1 className="mt-2 font-serif text-4xl leading-tight">蜡烛罐尺寸表</h1>
       <p className="mt-4 text-base leading-7 text-ink/80">
-        These 15 listings are named in US fluid ounces, which is what candle
-        brands search. Mouth, base, height, water capacity, and approximate wax
-        fill for 101 moulds are in the{" "}
+        Candle jar size chart for the finished empty jars, grouped by US fluid
+        ounce. The 6 oz listing is the transparent gray jar with a lid. Amber
+        jars with a lid are 4 oz, 7 oz, 8 oz, 10 oz, or 12 oz, depending on the
+        listing. Mouth, base, height, water capacity, and approximate wax fill
+        are in the{" "}
         <Link href="/size-guide" className="text-accent hover:underline">
-          Size Guide
+          蜡烛罐尺寸表
         </Link>
-        . This page only groups the finished listings by ounce.
+        .
       </p>
       <p className="mt-3 text-base leading-7 text-ink/80">
         Every jar below is empty. You fill the wax. MOQ {site.moq} pcs. Price
