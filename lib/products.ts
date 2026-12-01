@@ -47,7 +47,7 @@ const productMeta: Record<string, string> = {
   "clear-black-blue-small":
     "Clear, black or blue glass candle jar from Xuzhou. Empty vessel in 3, 4 and 8 oz. Factory-direct, free stock samples, MOQ 240 pcs per color. Request a Quote.",
   "clear-gray-lid":
-    "Transparent gray glass candle jar with lid from Xuzhou. Empty vessel in 6, 8, 10, 12 and 14 oz. Factory-direct, free stock samples, MOQ 240 pcs. On request.",
+    "6盎司蜡烛罐 is this transparent gray jar with a lid, not amber. Empty vessel in 6, 8, 10, 12 and 14 oz from Xuzhou. Free stock samples, MOQ 240 pcs. On request.",
   "amber-square-lid-box":
     "Amber square glass candle jar with lid and paper box from Xuzhou. Empty vessel in 4, 8 and 10 oz. Factory-direct, free stock samples, MOQ 240 pcs. On request.",
   "brown-black-lid":

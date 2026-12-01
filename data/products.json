@@ -44,7 +44,7 @@
     "image": "/products/amber-square-lids.jpg",
     "imageLook": "filled",
     "alibabaUrl": "https://www.alibaba.com/product-detail/Custom-Private-Label-Unique-Candle-Vessels_1601298258898.html",
-    "summary": "带盖方形琥珀色玻璃蜡烛罐。Empty amber square jar with a lid, no paper box. 4 oz / 8 oz / 12 oz. MOQ 240."
+    "summary": "带盖方形琥珀色玻璃蜡烛罐。Empty amber square jar with a lid, no paper box. 4 oz / 8 oz / 12 oz. 不是 6 oz。MOQ 240."
   },
   {
     "slug": "black-champagne-gold",
@@ -109,7 +109,7 @@
   },
   {
     "slug": "clear-gray-lid",
-    "title": "Transparent Gray Candle Jar with Lid",
+    "title": "6盎司蜡烛罐 Transparent Gray Jar with Lid",
     "colors": ["gray"],
     "shape": "round",
     "sizesOz": [6, 8, 10, 12, 14],
@@ -120,7 +120,7 @@
     "image": "/products/clear-gray-lid.jpg",
     "imageLook": "filled",
     "alibabaUrl": "https://www.alibaba.com/product-detail/Custom-Private-Label-Unique-Candle-Vessels_1601727838520.html",
-    "summary": "Transparent gray jar with lid. Empty vessel. 6oz / 8oz / 10oz / 12oz / 14oz."
+    "summary": "6盎司蜡烛罐。这是透明灰带盖罐，不是琥珀色。Empty jar with a lid, no paper box. 6 oz / 8 oz / 10 oz / 12 oz / 14 oz. MOQ 240."
   },
   {
     "slug": "amber-square-lid-box",
@@ -135,7 +135,7 @@
     "image": "/products/amber-square-lid-box.jpg",
     "imageLook": "filled",
     "alibabaUrl": "https://www.alibaba.com/product-detail/Custom-Private-Label-Unique-Candle-Vessels_1601370646107.html",
-    "summary": "Amber square jar with lid and box. Empty vessel. 4oz / 8oz / 10oz. Separate listing from the lid-only amber square."
+    "summary": "Amber square jar with lid and box. Empty vessel. 4 oz / 8 oz / 10 oz. 不是 6 oz。Separate listing from the lid-only amber square."
   },
   {
     "slug": "brown-black-lid",
@@ -210,7 +210,7 @@
     "image": "/products/transparent-amber-glass-lid-box.jpg",
     "imageLook": "filled",
     "alibabaUrl": "https://www.alibaba.com/product-detail/Transparent-Amber-Glass-Candle-Jars-8oz_1601954723781.html",
-    "summary": "琥珀色带盖蜡烛罐。Empty transparent amber candle jar with a glass lid and a paper box. 7 oz and 12 oz. MOQ 240."
+    "summary": "琥珀色带盖蜡烛罐。Empty transparent amber candle jar with a glass lid and a paper box. 7 oz and 12 oz. 不是 6 oz。MOQ 240."
   },
   {
     "slug": "black-glass-lid-box",

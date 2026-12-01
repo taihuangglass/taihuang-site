@@ -8,9 +8,9 @@ import { filterProducts, hasActiveFilters, parseFilters } from "@/lib/filters";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Empty glass candle jars",
+  title: "玻璃蜡烛罐",
   description:
-    "Factory-direct empty glass candle jars from Xuzhou. Filter by shape, color, size and lid. Free stock samples; MOQ 240 pcs per size per color. Request a Quote.",
+    "玻璃蜡烛罐. Factory-direct empty jars from Xuzhou. Filter by shape, color, size and lid. Free stock samples, MOQ 240 pcs per size per color. Request a Quote.",
   alternates: { canonical: "/products" },
 };
 
@@ -27,7 +27,11 @@ export default async function ProductsPage({
   return (
     <div className="mx-auto max-w-6xl px-5 py-12 md:px-8">
       <p className="text-xs uppercase tracking-[0.16em] text-muted">Catalog</p>
-      <h1 className="mt-2 font-serif text-4xl">Empty glass candle jars</h1>
+      <h1 className="mt-2 font-serif text-4xl">玻璃蜡烛罐</h1>
+      <p className="mt-3 max-w-2xl text-ink/75">
+        空玻璃蜡烛罐，徐州工厂直接供货。没有 6 oz 琥珀色罐。6 oz
+        是透明灰带盖罐。
+      </p>
       <p className="mt-3 max-w-2xl text-ink/75">
         Vessels only. You fill the candle. Every SKU is Request a Quote, MOQ 240
         pcs per size per color.

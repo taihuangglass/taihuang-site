@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { guidePath, guides, lidGuideSlugs } from "@/lib/guides";
@@ -9,12 +10,14 @@ export function LidGuide({
   intro,
   options,
   current,
+  note,
 }: {
   eyebrow: string
   title: string
   intro: string
   options: string[]
   current: (typeof lidGuideSlugs)[number]
+  note?: ReactNode
 }) {
   const others = guides.filter(
     (g) => g.slug !== current && (lidGuideSlugs as readonly string[]).includes(g.slug),
@@ -29,6 +32,7 @@ export function LidGuide({
       <p className="mt-6 text-xs uppercase tracking-[0.16em] text-muted">{eyebrow}</p>
       <h1 className="mt-2 font-serif text-4xl leading-tight">{title}</h1>
       <p className="mt-4 text-base leading-7 text-ink/80">{intro}</p>
+      {note}
 
       <h2 className="mt-10 font-serif text-2xl">Options</h2>
       <ul className="mt-3 list-disc space-y-1 pl-5 text-base leading-7 text-ink/80">

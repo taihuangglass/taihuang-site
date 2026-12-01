@@ -16,6 +16,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+const finder = [
+  { href: "/products/amber-empty-spout-8-12", label: "按摩蜡烛罐" },
+  { href: "/products/transparent-amber-glass-lid-box", label: "琥珀色带盖蜡烛罐" },
+  { href: "/products/black-glass-lid-box", label: "带盖黑色玻璃蜡烛罐" },
+  { href: "/products/amber-square-lids", label: "带盖方形玻璃蜡烛罐" },
+  { href: "/products/iridescent-clear-pink-black", label: "彩虹色蜡烛罐" },
+  { href: "/products/iridescent-clear-lid", label: "彩虹色带盖罐" },
+  { href: "/products/clear-gray-lid", label: "6盎司透明灰罐" },
+  { href: "/guides/wood-candle-jar-lids", label: "带木盖的黑色蜡烛罐" },
+  { href: "/size-guide", label: "蜡烛罐尺寸表" },
+];
+
 const oem = [
   {
     title: "Color",
@@ -75,6 +87,23 @@ export default function Home() {
             </Link>
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 pt-12 md:px-8">
+        <h2 className="font-serif text-2xl">按罐找</h2>
+        <p className="mt-3 max-w-3xl text-sm leading-6 text-ink/75">
+          没有 6 oz 琥珀色罐。6 oz 是透明灰带盖罐。琥珀色带盖是 4 oz、7 oz、8
+          oz、10 oz 或 12 oz。
+        </p>
+        <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+          {finder.map((item) => (
+            <li key={item.href}>
+              <Link href={item.href} className="text-accent hover:underline">
+                {item.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-16 md:px-8">
