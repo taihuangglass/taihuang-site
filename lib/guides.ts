@@ -1,9 +1,9 @@
 export const guides = [
   {
     slug: "heat-resistant-glass-candle-jars",
-    title: "Heat-resistant glass candle jars",
+    title: "耐热玻璃罐",
     description:
-      "Every Taihuang catalog jar is heat-resistant. Public ASTM C149 report covers two sample sizes. Ask for a test on the mould you order. From Xuzhou. MOQ 240 pcs.",
+      "耐热玻璃罐. Every catalog jar is heat-resistant. The public ASTM C149 report covers two sample sizes only. Ask for a test on the mould you order. MOQ 240 pcs.",
   },
   {
     slug: "glass-lid-candle-jars",

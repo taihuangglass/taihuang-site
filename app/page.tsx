@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 };
 
 const finder = [
-  { href: "/products/amber-empty-spout-8-12", label: "按摩蜡烛罐" },
+  { href: "/products/amber-empty-spout-8-12", label: "带嘴按摩蜡烛罐" },
   { href: "/products/transparent-amber-glass-lid-box", label: "琥珀色带盖蜡烛罐" },
   { href: "/products/black-glass-lid-box", label: "带盖黑色玻璃蜡烛罐" },
   { href: "/products/amber-square-lids", label: "带盖方形玻璃蜡烛罐" },

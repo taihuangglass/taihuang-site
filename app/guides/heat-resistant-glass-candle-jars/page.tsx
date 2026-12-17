@@ -57,9 +57,11 @@ export default function HeatGuidePage() {
       <p className="mt-6 text-xs uppercase tracking-[0.16em] text-muted">
         For candle brands
       </p>
-      <h1 className="mt-2 font-serif text-4xl leading-tight">
-        Heat-resistant glass candle jars
-      </h1>
+      <h1 className="mt-2 font-serif text-4xl leading-tight">耐热玻璃罐</h1>
+      <p className="mt-4 text-base leading-7 text-ink/80">
+        目录里每只罐子都是耐热玻璃蜡烛罐。现在能出示的 ASTM C149
+        报告只覆盖两个送检尺寸。要测你下单的尺寸，在询价里说明。
+      </p>
       <p className="mt-4 text-base leading-7 text-ink/80">
         Every jar in the {site.brand} catalog is a heat-resistant candle jar
         for hot-wax pouring. The document we can show today is an ASTM C149
