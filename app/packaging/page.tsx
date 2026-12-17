@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CtaLink, QUOTE_LABEL } from "@/components/CtaLink";
 import { PackagingMedia } from "@/components/PackagingMedia";
 import { site } from "@/lib/site";
@@ -18,6 +19,30 @@ export default function PackagingPage() {
       <p className="mt-3 max-w-2xl text-ink/75">
         Lids and custom boxes are optional with jar orders. Price on inquiry.
         MOQ {site.moq} pcs.
+      </p>
+      <p className="mt-4 max-w-2xl text-sm leading-6 text-ink/75">
+        How each lid is quoted:{" "}
+        <Link
+          href="/guides/metal-candle-jar-lids"
+          className="text-accent hover:underline"
+        >
+          Metal candle jar lids
+        </Link>
+        ,{" "}
+        <Link
+          href="/guides/bamboo-candle-jar-lids"
+          className="text-accent hover:underline"
+        >
+          Bamboo candle jar lids
+        </Link>
+        , and{" "}
+        <Link
+          href="/guides/wood-candle-jar-lids"
+          className="text-accent hover:underline"
+        >
+          带木盖的黑色蜡烛罐
+        </Link>
+        .
       </p>
       <div className="mt-10">
         <PackagingMedia />

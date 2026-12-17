@@ -96,6 +96,10 @@ export default function GlassLidCandleJarsPage() {
         <Link href="/guides/glass-candle-jar-sizes" className="text-accent hover:underline">
           size guide
         </Link>
+        . Mouth, base, and height in millimetres are in the{" "}
+        <Link href="/size-guide" className="text-accent hover:underline">
+          蜡烛罐尺寸表
+        </Link>
         .
       </p>
 

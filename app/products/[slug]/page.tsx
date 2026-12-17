@@ -43,6 +43,51 @@ export async function generateMetadata({
   };
 }
 
+const linkClass = "text-accent hover:underline";
+
+function ProductGuideNotes({ slug }: { slug: string }) {
+  const glassAnchor =
+    slug === "transparent-amber-glass-lid-box"
+      ? "琥珀色带盖蜡烛罐"
+      : slug === "black-glass-lid-box"
+        ? "带盖黑色玻璃蜡烛罐"
+        : slug === "amber-empty-spout-8-12"
+          ? "带嘴按摩蜡烛罐"
+          : null;
+  const woodLead =
+    slug === "black-glass-lid-box"
+      ? "这只是玻璃盖，不是木盖。木盖按罐口另报，见"
+      : slug === "black-luxury-lid-box"
+        ? "这只自带盖和纸盒，规格里没有写木盖。木盖按罐口另报，见"
+        : null;
+  if (!glassAnchor && !woodLead) return null;
+
+  return (
+    <>
+      {glassAnchor ? (
+        <p className="mt-3 text-sm leading-6 text-ink/75">
+          {slug === "amber-empty-spout-8-12"
+            ? "这只没有盖。它和玻璃盖罐写在同一页："
+            : "玻璃盖说明见"}{" "}
+          <Link href="/guides/glass-lid-candle-jars" className={linkClass}>
+            {glassAnchor}
+          </Link>
+          。
+        </p>
+      ) : null}
+      {woodLead ? (
+        <p className="mt-3 text-sm leading-6 text-ink/75">
+          {woodLead}{" "}
+          <Link href="/guides/wood-candle-jar-lids" className={linkClass}>
+            带木盖的黑色蜡烛罐
+          </Link>
+          。
+        </p>
+      ) : null}
+    </>
+  );
+}
+
 export default async function ProductPage({
   params,
 }: {
@@ -108,6 +153,7 @@ export default async function ProductPage({
             Empty glass vessel. You fill the candle. Quotes on request. No
             published USD price.
           </p>
+          <ProductGuideNotes slug={product.slug} />
           <dl className="mt-8 divide-y divide-line border-y border-line">
             {specs.map(([k, v]) => (
               <div key={k} className="flex justify-between gap-4 py-3 text-sm">

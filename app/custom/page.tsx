@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { InquiryForm } from "@/components/InquiryForm";
 import { coatingReport } from "@/lib/certs";
 import { site } from "@/lib/site";
@@ -42,7 +43,40 @@ export default function CustomPage() {
         {blocks.map((b) => (
           <article key={b.title} className="rounded-2xl border border-line bg-card p-6">
             <h2 className="font-serif text-2xl">{b.title}</h2>
-            <p className="mt-3 text-sm leading-6 text-ink/75">{b.body}</p>
+            <p className="mt-3 text-sm leading-6 text-ink/75">
+              {b.body}
+              {b.title === "Lids" ? (
+                <>
+                  {" "}
+                  See{" "}
+                  <Link href="/packaging" className="text-accent hover:underline">
+                    Lids &amp; Packaging
+                  </Link>
+                  ,{" "}
+                  <Link
+                    href="/guides/metal-candle-jar-lids"
+                    className="text-accent hover:underline"
+                  >
+                    Metal candle jar lids
+                  </Link>
+                  ,{" "}
+                  <Link
+                    href="/guides/bamboo-candle-jar-lids"
+                    className="text-accent hover:underline"
+                  >
+                    Bamboo candle jar lids
+                  </Link>
+                  , and{" "}
+                  <Link
+                    href="/guides/wood-candle-jar-lids"
+                    className="text-accent hover:underline"
+                  >
+                    带木盖的黑色蜡烛罐
+                  </Link>
+                  .
+                </>
+              ) : null}
+            </p>
           </article>
         ))}
       </div>

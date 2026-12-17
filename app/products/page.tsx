@@ -66,7 +66,7 @@ export default async function ProductsPage({
               href="/products/amber-empty-spout-8-12"
               className="text-accent hover:underline"
             >
-              Empty amber spout jar
+              带嘴按摩蜡烛罐
             </Link>
             {" — 8 oz / 12 oz. No lid, no box."}
           </li>
@@ -75,7 +75,7 @@ export default async function ProductsPage({
               href="/products/transparent-amber-glass-lid-box"
               className="text-accent hover:underline"
             >
-              Transparent amber jar
+              琥珀色带盖蜡烛罐
             </Link>
             {" — glass lid, paper box, 7 oz / 12 oz. Empty vessel."}
           </li>
@@ -84,7 +84,7 @@ export default async function ProductsPage({
               href="/products/black-glass-lid-box"
               className="text-accent hover:underline"
             >
-              Black jar
+              带盖黑色玻璃蜡烛罐
             </Link>
             {" — glass lid, paper box, 7 oz / 12 oz. Empty vessel."}
           </li>

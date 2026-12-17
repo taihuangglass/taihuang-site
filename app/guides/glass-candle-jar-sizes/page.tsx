@@ -67,6 +67,18 @@ export default function SizesGuidePage() {
                   </li>
                 ))}
               </ul>
+              {oz === 8 ? (
+                <p className="mt-3 text-sm leading-6 text-ink/75">
+                  Water capacity and wax fill for this ounce are in the{" "}
+                  <Link
+                    href="/guides/8-oz-candle-jar-size-guide"
+                    className="text-accent hover:underline"
+                  >
+                    8 oz candle jar size guide
+                  </Link>
+                  .
+                </p>
+              ) : null}
             </section>
           );
         })}
