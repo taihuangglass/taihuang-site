@@ -6,6 +6,12 @@ export const guides = [
       "耐热玻璃罐. Every catalog jar is heat-resistant. The public ASTM C149 report covers two sample sizes only. Ask for a test on the mould you order. MOQ 240 pcs.",
   },
   {
+    slug: "how-to-choose-heat-resistant-glass-candle-jar",
+    title: "How to Choose a Heat-Resistant Glass Candle Jar",
+    description:
+      "How to choose a heat-resistant glass candle jar. The public ASTM C149 report covers two sample sizes only. Other moulds can be tested. Empty jars. MOQ 240.",
+  },
+  {
     slug: "glass-lid-candle-jars",
     title: "琥珀色带盖蜡烛罐",
     description:
@@ -22,6 +28,12 @@ export const guides = [
     title: "8 oz candle jar size guide",
     description:
       "Why an 8 oz candle jar is a marketing size. Read water capacity vs 70–80% wax fill, then pick Taihuang moulds by millimetres. Free stock samples. MOQ 240 pcs.",
+  },
+  {
+    slug: "8-oz-candle-jar-water-capacity-vs-wax-fill",
+    title: "8 oz Candle Jar Size Guide: Water Capacity vs Wax Fill",
+    description:
+      "8 oz names the candle you plan to sell, not the wax in the jar. Water capacity and a 70–80% wax-fill start are on the Size Guide. Empty jars. MOQ 240 pcs.",
   },
   {
     slug: "custom-glass-candle-jars",
@@ -46,6 +58,12 @@ export const guides = [
     title: "带木盖的黑色蜡烛罐",
     description:
       "带木盖的黑色蜡烛罐. Wood and wood-grain lids for empty black glass candle jars, matched to the mouth on the quote. Free stock samples, MOQ 240 pcs. Request a Quote.",
+  },
+  {
+    slug: "metal-bamboo-wood-lid-comparison",
+    title: "Metal, Bamboo, or Wood Lid for Candle Jars",
+    description:
+      "Compare metal, bamboo, and wood lids for empty glass candle jars. Each lid is matched to the jar mouth on your quote. Free stock samples. MOQ 240 pcs.",
   },
 ] as const;
 

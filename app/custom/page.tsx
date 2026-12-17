@@ -39,6 +39,29 @@ export default function CustomPage() {
         We make the jar. You fill the candle. MOQ {site.moq} pcs on OEM as well
         as catalog SKUs.
       </p>
+      <p className="mt-3 max-w-2xl text-sm leading-6 text-ink/75">
+        <Link
+          href="/guides/8-oz-candle-jar-water-capacity-vs-wax-fill"
+          className="text-accent hover:underline"
+        >
+          8 oz Candle Jar Size Guide: Water Capacity vs Wax Fill
+        </Link>
+        ,{" "}
+        <Link
+          href="/guides/how-to-choose-heat-resistant-glass-candle-jar"
+          className="text-accent hover:underline"
+        >
+          How to Choose a Heat-Resistant Glass Candle Jar
+        </Link>
+        , and{" "}
+        <Link
+          href="/guides/metal-bamboo-wood-lid-comparison"
+          className="text-accent hover:underline"
+        >
+          Metal, Bamboo, or Wood Lid for Candle Jars
+        </Link>
+        .
+      </p>
       <div className="mt-10 grid gap-5 sm:grid-cols-2">
         {blocks.map((b) => (
           <article key={b.title} className="rounded-2xl border border-line bg-card p-6">

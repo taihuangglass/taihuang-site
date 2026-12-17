@@ -54,6 +54,13 @@ export default function SizeGuidePage() {
           <Link href={guidePath("8-oz-candle-jar-size-guide")} className="text-accent hover:underline">
             Read the 8 oz candle jar size guide
           </Link>
+          .{" "}
+          <Link
+            href={guidePath("8-oz-candle-jar-water-capacity-vs-wax-fill")}
+            className="text-accent hover:underline"
+          >
+            8 oz Candle Jar Size Guide: Water Capacity vs Wax Fill
+          </Link>
           .
         </p>
       </section>
@@ -96,6 +103,14 @@ export default function SizeGuidePage() {
               className="text-accent hover:underline"
             >
               Glass lid candle jars
+            </Link>
+          </li>
+          <li>
+            <Link
+              href={guidePath("metal-bamboo-wood-lid-comparison")}
+              className="text-accent hover:underline"
+            >
+              Metal, Bamboo, or Wood Lid for Candle Jars
             </Link>
           </li>
         </ul>
@@ -147,6 +162,13 @@ export default function SizeGuidePage() {
             className="text-accent hover:underline"
           >
             Read the heat-resistance page
+          </Link>
+          .{" "}
+          <Link
+            href={guidePath("how-to-choose-heat-resistant-glass-candle-jar")}
+            className="text-accent hover:underline"
+          >
+            How to Choose a Heat-Resistant Glass Candle Jar
           </Link>
           .
         </p>

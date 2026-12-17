@@ -42,6 +42,27 @@ export default function PackagingPage() {
         >
           带木盖的黑色蜡烛罐
         </Link>
+        . Compare them in{" "}
+        <Link
+          href="/guides/metal-bamboo-wood-lid-comparison"
+          className="text-accent hover:underline"
+        >
+          Metal, Bamboo, or Wood Lid for Candle Jars
+        </Link>
+        . Jar size and heat:{" "}
+        <Link
+          href="/guides/8-oz-candle-jar-water-capacity-vs-wax-fill"
+          className="text-accent hover:underline"
+        >
+          8 oz Candle Jar Size Guide: Water Capacity vs Wax Fill
+        </Link>{" "}
+        and{" "}
+        <Link
+          href="/guides/how-to-choose-heat-resistant-glass-candle-jar"
+          className="text-accent hover:underline"
+        >
+          How to Choose a Heat-Resistant Glass Candle Jar
+        </Link>
         .
       </p>
       <div className="mt-10">
