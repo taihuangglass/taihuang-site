@@ -61,6 +61,13 @@ export default function SizeGuidePage() {
           >
             8 oz Candle Jar Size Guide: Water Capacity vs Wax Fill
           </Link>
+          .{" "}
+          <Link
+            href={guidePath("how-to-calculate-wax-fill-for-8-oz-8x9-cm-candle-jar")}
+            className="text-accent hover:underline"
+          >
+            How to Calculate Wax Fill for an 8 oz / 8×9 cm Glass Candle Jar
+          </Link>
           .
         </p>
       </section>

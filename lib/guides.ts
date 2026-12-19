@@ -36,6 +36,12 @@ export const guides = [
       "8 oz names the candle you plan to sell, not the wax in the jar. Water capacity and a 70–80% wax-fill start are on the Size Guide. Empty jars. MOQ 240 pcs.",
   },
   {
+    slug: "how-to-calculate-wax-fill-for-8-oz-8x9-cm-candle-jar",
+    title: "How to Calculate Wax Fill for an 8 oz / 8×9 cm Glass Candle Jar",
+    description:
+      "How to estimate wax fill for the 8090 Candle Jar: 315 ml of water, about 221–252 g at 70–80%. Millimetres are on the Size Guide. Empty jars. MOQ 240 pcs.",
+  },
+  {
     slug: "custom-glass-candle-jars",
     title: "Custom glass candle jars",
     description:
