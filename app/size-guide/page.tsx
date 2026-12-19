@@ -35,7 +35,15 @@ export default function SizeGuidePage() {
         is not on our size sheet; ask on the quote. The 6 oz finished listing
         is the transparent gray jar with a lid. Amber jars with a lid are 4 oz,
         7 oz, 8 oz, 10 oz, or 12 oz, depending on the listing. Empty jars only.
-        MOQ {site.moq} pcs. Price on inquiry.
+        MOQ {site.moq} pcs. Price on inquiry. What that minimum covers for stock
+        and custom orders is in{" "}
+        <Link
+          href={guidePath("moq-240-pieces-for-small-brands-and-custom-orders")}
+          className="text-accent hover:underline"
+        >
+          MOQ 240 Pieces: What It Means for Small Brands and Custom Candle Jar Orders
+        </Link>
+        .
       </p>
 
       <section className="mt-6 max-w-3xl rounded-2xl border border-line bg-card p-5 text-sm leading-6 text-ink/80">

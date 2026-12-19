@@ -42,6 +42,12 @@ export const guides = [
       "How to estimate wax fill for the 8090 Candle Jar: 315 ml of water, about 221–252 g at 70–80%. Millimetres are on the Size Guide. Empty jars. MOQ 240 pcs.",
   },
   {
+    slug: "moq-240-pieces-for-small-brands-and-custom-orders",
+    title: "MOQ 240 Pieces: What It Means for Small Brands and Custom Candle Jar Orders",
+    description:
+      "The minimum order is 240 pieces per size and color, including custom color, logo, and paper boxes. Stock samples do not count toward that run. MOQ 240 pcs.",
+  },
+  {
     slug: "custom-glass-candle-jars",
     title: "Custom glass candle jars",
     description:

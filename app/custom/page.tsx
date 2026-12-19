@@ -37,7 +37,14 @@ export default function CustomPage() {
       <h1 className="mt-2 font-serif text-4xl">Custom empty vessels</h1>
       <p className="mt-3 max-w-2xl text-ink/75">
         We make the jar. You fill the candle. MOQ {site.moq} pcs on OEM as well
-        as catalog SKUs.
+        as catalog SKUs.{" "}
+        <Link
+          href="/guides/moq-240-pieces-for-small-brands-and-custom-orders"
+          className="text-accent hover:underline"
+        >
+          MOQ 240 Pieces: What It Means for Small Brands and Custom Candle Jar Orders
+        </Link>
+        .
       </p>
       <p className="mt-3 max-w-2xl text-sm leading-6 text-ink/75">
         <Link
