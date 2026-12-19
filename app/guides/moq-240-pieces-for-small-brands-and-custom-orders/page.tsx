@@ -43,7 +43,7 @@ export default function MoqGuidePage() {
       <ul className="mt-3 list-disc space-y-1 pl-5 text-base leading-7 text-ink/80">
         <li>Standard clear, amber, black, or other stock colors from the catalog.</li>
         <li>Matching lids (metal, bamboo, wood, or glass) when ordered with the jars.</li>
-        <li>Logo engraving or hot-stamping on metal, bamboo, or wood lids.</li>
+        <li>Laser engraving on metal, bamboo, or wood lids.</li>
         <li>Custom jar color matched to a Pantone reference.</li>
         <li>Custom paper box packaging.</li>
       </ul>
@@ -56,8 +56,8 @@ export default function MoqGuidePage() {
 
       <h2 className="mt-10 font-serif text-2xl">How custom options work</h2>
       <p className="mt-3 text-base leading-7 text-ink/80">
-        You can supply a Pantone color for the jar. Logo engraving or
-        hot-stamping is available on metal, bamboo, and wood lids. Glass lids
+        You can supply a Pantone color for the jar. Laser engraving is
+        available on metal, bamboo, and wood lids. Glass lids
         can be colored to match the jar on selected models. Custom paper boxes
         can be made in the styles shown on the{" "}
         <Link href="/packaging" className="text-accent hover:underline">
